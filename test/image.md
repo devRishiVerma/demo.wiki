@@ -1,4 +1,4 @@
-![Two](/uploads/two.png "Two")<!-- TITLE: Image -->
+![Two](/uploads/two.png "Two")
 <!-- SUBTITLE: A quick summary of Image -->
 
 # Header
