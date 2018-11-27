@@ -1,1 +1,2 @@
-{maketoc:box , maxdepth:4	}
+{maketoc:box},
+{maxdepth:4}
