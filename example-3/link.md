@@ -1,1 +1,1 @@
-~~blue:text~~
+''text''
