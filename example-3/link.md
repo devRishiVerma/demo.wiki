@@ -1,1 +1,1 @@
-{maketoc:box,:Numeric}
+{maketoc:box}
