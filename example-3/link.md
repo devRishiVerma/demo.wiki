@@ -1,1 +1,1 @@
-{maketoc:box}
+{maketoc:box , maxdepth:Numeric	}
