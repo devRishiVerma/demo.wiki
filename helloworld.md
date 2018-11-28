@@ -9,7 +9,7 @@
 _muskan_
 
 !muskan
-var simplemde = new SimpleMDE({
+`var simplemde = new SimpleMDE({
 	autofocus: true,
 	autosave: {
 		enabled: true,
@@ -74,4 +74,4 @@ var simplemde = new SimpleMDE({
 	tabSize: 4,
 	toolbar: false,
 	toolbarTips: false,
-});
+});`
