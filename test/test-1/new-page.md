@@ -57,7 +57,7 @@ var simplemde = new SimpleMDE({ element: $("#MyID")[0] });
 
 ## Get/set the content
 
-```JavaScript
+```HTML
 simplemde.value();
 ```
 
